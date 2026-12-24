@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # ⚡ Rock-Bit Crypto Exchange
@@ -83,40 +84,47 @@ Designed with modern glassmorphism aesthetics, live Binance market data integrat
 
 ### 🛡️ Admin Dashboard & Control Center
 
-- **📈 Executive Analytics (`/admin-home`)**: Interactive Recharts graphs displaying **User Growth**, **Trade Volume by Coin**, **Order Ratios**, and **Revenue Statistics**.
-- **👥 User Management & CRUD (`/admin-profile`)**:
-  - Stateful user administration (Add, Edit, Delete, Suspend/Activate, KYC verification toggle).
-  - 15 selectable custom SVG avatars.
-  - User activity timelines and interactive 3-dots action menus.
-- **📊 Admin Markets Terminal (`/admin-markets`)**: Real-time candlestick charts and spot market pairs switcher.
-- **🛒 Checkout & Order Auditing (`/admin-checkout`, `/admin-orders`)**: Complete transaction history table with fee tracking and search filters.
-- **💳 Wallet Analytics (`/admin-wallet`)**: Deposit vs withdrawal cash flow graphs and per-user wallet breakdowns.
 
----
+# RockBit-Nexus
 
-## 📦 Tech Stack & Architecture
+A modern crypto trading platform with interactive trading interfaces, user management, wallet analytics, and an administrative dashboard.
 
-- **Frontend Framework:** Next.js 16 (App Router) & React 19
-- **Styling:** Tailwind CSS v4 & Lucide/React Icons
-- **Data Visualization:** Recharts & Interactive Custom SVG Trading Charts
-- **3D Graphics:** Three.js & React Three Fiber (`@react-three/fiber`, `@react-three/drei`)
-- **Authentication & Database:** Better Auth & Supabase PostgreSQL
-- **Deployment:** Vercel Cloud Platform
+## ✨ Key Features
 
----
+### Admin Dashboard
+
+- **Executive Analytics (`/admin-home`)**: Interactive Recharts graphs displaying User Growth, Trade Volume by Coin, Order Ratios, and Revenue Statistics.
+- **User Management (`/admin-profile`)**: Add, Edit, Delete, Suspend/Activate users and manage KYC verification.
+- 15 selectable custom SVG avatars.
+- User activity timelines and interactive action menus.
+- **Admin Markets (`/admin-markets`)**: Candlestick charts and spot market pairs switcher.
+- **Checkout & Order Auditing**: Transaction history, fee tracking, and search filters.
+- **Wallet Analytics (`/admin-wallet`)**: Deposit vs withdrawal graphs and per-user wallet breakdowns.
+
+## 📦 Tech Stack
+
+| Category | Technology |
+|---|---|
+| Frontend | Next.js 16, React 19 |
+| Styling | Tailwind CSS v4 |
+| Icons | Lucide React |
+| Charts | Recharts |
+| 3D Graphics | Three.js, React Three Fiber |
+| Authentication | Better Auth |
+| Database | Supabase PostgreSQL |
+| Deployment | Vercel |
 
 ## 🛠️ Installation & Setup
 
 ### Prerequisites
+- Node.js v18 or higher
+- npm or yarn
 
-- **Node.js**: v18.0.0 or higher
-- **npm** or **yarn**
-
-### 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
-git clone https://github.com/CoderGUY47/Rock-Bit.git
-cd Rock-Bit
+git clone https://github.com/munesha1/RockBit-Nexus.git
+cd RockBit-Nexus
 ```
 
 ### 2. Install Dependencies
@@ -142,41 +150,35 @@ BETTER_AUTH_SECRET=your_better_auth_secret
 BETTER_AUTH_URL=http://localhost:3000
 ```
 
+Never commit real API keys, passwords, or secret credentials.
+
 ### 4. Run Development Server
 
 ```bash
 npm run dev
 ```
 
-> **Note:** Access the admin dashboard via `http://localhost:3000/admin-home`.
+Open http://localhost:3000 in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Admin dashboard: http://localhost:3000/admin-home
 
----
-
-## 🚢 Production Deployment
-
-To build and verify the application for production:
+## 🚀 Production Build
 
 ```bash
 npm run build
 npm run start
 ```
 
-Deploy directly to **Vercel**:
+Deploy using Vercel:
 
 ```bash
 npx vercel
 ```
 
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
 ---
 
-## 🤝 Contributing & License
-
-Contributions, issues, and feature requests are welcome!
-
-Distributed under the **MIT License**. See `LICENSE` for more information.
-
-<div align="center">
-  <sub>Built with ❤️ by the Rock-Bit Team</sub>
-</div>
+**Built with ❤️ by the RockBit-Nexus Team**
